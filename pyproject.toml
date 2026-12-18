@@ -1,0 +1,28 @@
+[project]
+name = "additive-interaction-worksheet"
+version = "0.1.0"
+description = "Additive interaction (RERI, AP, S) from a four-by-two table, checked against public references"
+requires-python = ">=3.12"
+dependencies = [
+    "numpy>=2.0",
+    "scipy>=1.14",
+    "xlrd>=2.0.1",
+    "msoffcrypto-tool>=5.4",
+    "pandas>=2.2",
+]
+
+[dependency-groups]
+dev = ["pytest>=8", "ruff>=0.8"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/addint"]
+
+[tool.ruff]
+line-length = 100
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

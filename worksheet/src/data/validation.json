@@ -1,0 +1,1309 @@
+{
+ "versions": {
+  "R": "4.6.2",
+  "epiR": "3.0.1",
+  "interactionR": "0.1.7"
+ },
+ "cases": [
+  {
+   "id": "rothman_keller",
+   "label": "Rothman and Keller (1972): mouth and pharynx cancer by alcohol (A) and smoking (B), case-control",
+   "design": "odds",
+   "groups": [
+    [
+     3,
+     20
+    ],
+    [
+     6,
+     12
+    ],
+    [
+     8,
+     18
+    ],
+    [
+     225,
+     166
+    ]
+   ],
+   "recode": false,
+   "refs": [
+    {
+     "tool": "Hosmer and Lemeshow (1992, p. 455), as quoted on the epiR help page",
+     "url": "https://search.r-project.org/CRAN/refmans/epiR/html/epi.interaction.html",
+     "kind": "published",
+     "measure": "reri",
+     "method": "delta",
+     "part": "est",
+     "value": 3.74,
+     "tol": 0.0050000010000000004
+    },
+    {
+     "tool": "Hosmer and Lemeshow (1992, p. 455), as quoted on the epiR help page",
+     "url": "https://search.r-project.org/CRAN/refmans/epiR/html/epi.interaction.html",
+     "kind": "published",
+     "measure": "reri",
+     "method": "delta",
+     "part": "lower",
+     "value": -1.84,
+     "tol": 0.0050000010000000004
+    },
+    {
+     "tool": "Hosmer and Lemeshow (1992, p. 455), as quoted on the epiR help page",
+     "url": "https://search.r-project.org/CRAN/refmans/epiR/html/epi.interaction.html",
+     "kind": "published",
+     "measure": "reri",
+     "method": "delta",
+     "part": "upper",
+     "value": 9.32,
+     "tol": 0.0050000010000000004
+    },
+    {
+     "tool": "epiR 3.0.1 epi.interaction",
+     "url": "https://cran.r-project.org/package=epiR",
+     "kind": "run",
+     "measure": "reri",
+     "method": "delta",
+     "part": "est",
+     "value": 3.73984828201696,
+     "tol": 3.7398482820169595e-06
+    },
+    {
+     "tool": "epiR 3.0.1 epi.interaction",
+     "url": "https://cran.r-project.org/package=epiR",
+     "kind": "run",
+     "measure": "reri",
+     "method": "delta",
+     "part": "lower",
+     "value": -1.83667911072283,
+     "tol": 1.83667911072283e-06
+    },
+    {
+     "tool": "epiR 3.0.1 epi.interaction",
+     "url": "https://cran.r-project.org/package=epiR",
+     "kind": "run",
+     "measure": "reri",
+     "method": "delta",
+     "part": "upper",
+     "value": 9.31637567475675,
+     "tol": 9.31637567475675e-06
+    },
+    {
+     "tool": "epiR 3.0.1 epi.interaction",
+     "url": "https://cran.r-project.org/package=epiR",
+     "kind": "run",
+     "measure": "ap",
+     "method": "delta",
+     "part": "est",
+     "value": 0.413876543209873,
+     "tol": 1e-06
+    },
+    {
+     "tool": "epiR 3.0.1 epi.interaction",
+     "url": "https://cran.r-project.org/package=epiR",
+     "kind": "run",
+     "measure": "ap",
+     "method": "delta",
+     "part": "lower",
+     "value": -0.0730632509427456,
+     "tol": 1e-06
+    },
+    {
+     "tool": "epiR 3.0.1 epi.interaction",
+     "url": "https://cran.r-project.org/package=epiR",
+     "kind": "run",
+     "measure": "ap",
+     "method": "delta",
+     "part": "upper",
+     "value": 0.900816337362492,
+     "tol": 1e-06
+    },
+    {
+     "tool": "epiR 3.0.1 epi.interaction",
+     "url": "https://cran.r-project.org/package=epiR",
+     "kind": "run",
+     "measure": "s",
+     "method": "delta",
+     "part": "est",
+     "value": 1.87048192771083,
+     "tol": 1.87048192771083e-06
+    },
+    {
+     "tool": "epiR 3.0.1 epi.interaction",
+     "url": "https://cran.r-project.org/package=epiR",
+     "kind": "run",
+     "measure": "s",
+     "method": "delta",
+     "part": "lower",
+     "value": 0.646042977273173,
+     "tol": 1e-06
+    },
+    {
+     "tool": "epiR 3.0.1 epi.interaction",
+     "url": "https://cran.r-project.org/package=epiR",
+     "kind": "run",
+     "measure": "s",
+     "method": "delta",
+     "part": "upper",
+     "value": 5.41558807226756,
+     "tol": 5.415588072267559e-06
+    },
+    {
+     "tool": "interactionR 0.1.7 MOVER",
+     "url": "https://cran.r-project.org/package=interactionR",
+     "kind": "run",
+     "measure": "reri",
+     "method": "mover",
+     "part": "est",
+     "value": 3.73984828201696,
+     "tol": 3.7398482820169595e-06
+    },
+    {
+     "tool": "interactionR 0.1.7 MOVER",
+     "url": "https://cran.r-project.org/package=interactionR",
+     "kind": "run",
+     "measure": "reri",
+     "method": "mover",
+     "part": "lower",
+     "value": -11.4297670919425,
+     "tol": 1.1429767091942499e-05
+    },
+    {
+     "tool": "interactionR 0.1.7 MOVER",
+     "url": "https://cran.r-project.org/package=interactionR",
+     "kind": "run",
+     "measure": "reri",
+     "method": "mover",
+     "part": "upper",
+     "value": 21.8722152337708,
+     "tol": 2.18722152337708e-05
+    },
+    {
+     "tool": "interactionR 0.1.7 MOVER",
+     "url": "https://cran.r-project.org/package=interactionR",
+     "kind": "run",
+     "measure": "ap",
+     "method": "mover",
+     "part": "est",
+     "value": 0.413876543209873,
+     "tol": 1e-06
+    },
+    {
+     "tool": "interactionR 0.1.7 MOVER",
+     "url": "https://cran.r-project.org/package=interactionR",
+     "kind": "run",
+     "measure": "ap",
+     "method": "mover",
+     "part": "lower",
+     "value": -0.377507552986639,
+     "tol": 1e-06
+    },
+    {
+     "tool": "interactionR 0.1.7 MOVER",
+     "url": "https://cran.r-project.org/package=interactionR",
+     "kind": "run",
+     "measure": "ap",
+     "method": "mover",
+     "part": "upper",
+     "value": 0.811323599692359,
+     "tol": 1e-06
+    },
+    {
+     "tool": "interactionR 0.1.7 MOVER",
+     "url": "https://cran.r-project.org/package=interactionR",
+     "kind": "run",
+     "measure": "s",
+     "method": "mover",
+     "part": "est",
+     "value": 1.87048192771083,
+     "tol": 1.87048192771083e-06
+    },
+    {
+     "tool": "interactionR 0.1.7 MOVER",
+     "url": "https://cran.r-project.org/package=interactionR",
+     "kind": "run",
+     "measure": "s",
+     "method": "mover",
+     "part": "lower",
+     "value": 0.646042977273173,
+     "tol": 1e-06
+    },
+    {
+     "tool": "interactionR 0.1.7 MOVER",
+     "url": "https://cran.r-project.org/package=interactionR",
+     "kind": "run",
+     "measure": "s",
+     "method": "mover",
+     "part": "upper",
+     "value": 5.41558807226756,
+     "tol": 5.415588072267559e-06
+    },
+    {
+     "tool": "Zou's SAS code (port)",
+     "url": "https://doi.org/10.1093/aje/kwn104",
+     "kind": "run",
+     "measure": "reri",
+     "method": "mover",
+     "part": "est",
+     "value": 3.7398482820169576,
+     "tol": 3.739848282016958e-09
+    },
+    {
+     "tool": "Zou's SAS code (port)",
+     "url": "https://doi.org/10.1093/aje/kwn104",
+     "kind": "run",
+     "measure": "reri",
+     "method": "mover",
+     "part": "lower",
+     "value": -11.429767092008394,
+     "tol": 1.1429767092008395e-08
+    },
+    {
+     "tool": "Zou's SAS code (port)",
+     "url": "https://doi.org/10.1093/aje/kwn104",
+     "kind": "run",
+     "measure": "reri",
+     "method": "mover",
+     "part": "upper",
+     "value": 21.87221523386648,
+     "tol": 2.1872215233866483e-08
+    },
+    {
+     "tool": "Zou's SAS code (port)",
+     "url": "https://doi.org/10.1093/aje/kwn104",
+     "kind": "run",
+     "measure": "ap",
+     "method": "mover",
+     "part": "est",
+     "value": 0.41387654320987655,
+     "tol": 1e-09
+    },
+    {
+     "tool": "Zou's SAS code (port)",
+     "url": "https://doi.org/10.1093/aje/kwn104",
+     "kind": "run",
+     "measure": "ap",
+     "method": "mover",
+     "part": "lower",
+     "value": -0.3775075529867341,
+     "tol": 1e-09
+    },
+    {
+     "tool": "Zou's SAS code (port)",
+     "url": "https://doi.org/10.1093/aje/kwn104",
+     "kind": "run",
+     "measure": "ap",
+     "method": "mover",
+     "part": "upper",
+     "value": 0.8113235996932116,
+     "tol": 1e-09
+    },
+    {
+     "tool": "Zou's SAS code (port)",
+     "url": "https://doi.org/10.1093/aje/kwn104",
+     "kind": "run",
+     "measure": "s",
+     "method": "delta",
+     "part": "est",
+     "value": 1.8704819277108438,
+     "tol": 1.870481927710844e-09
+    },
+    {
+     "tool": "Zou's SAS code (port)",
+     "url": "https://doi.org/10.1093/aje/kwn104",
+     "kind": "run",
+     "measure": "s",
+     "method": "delta",
+     "part": "lower",
+     "value": 0.6460429772728371,
+     "tol": 1e-09
+    },
+    {
+     "tool": "Zou's SAS code (port)",
+     "url": "https://doi.org/10.1093/aje/kwn104",
+     "kind": "run",
+     "measure": "s",
+     "method": "delta",
+     "part": "upper",
+     "value": 5.415588072270462,
+     "tol": 5.415588072270462e-09
+    }
+   ]
+  },
+  {
+   "id": "nitrates",
+   "label": "Stata manual [R] reri, example 1: neural tube defects by drug (A) and nitrate (B), cohort",
+   "design": "risk",
+   "groups": [
+    [
+     112,
+     597
+    ],
+    [
+     27,
+     111
+    ],
+    [
+     67,
+     313
+    ],
+    [
+     16,
+     41
+    ]
+   ],
+   "recode": false,
+   "refs": [
+    {
+     "tool": "Stata manual, reri (printed output)",
+     "url": "https://www.stata.com/manuals/rreri.pdf",
+     "kind": "published",
+     "measure": "reri",
+     "method": "delta",
+     "part": "est",
+     "value": 0.4222523,
+     "tol": 2e-05
+    },
+    {
+     "tool": "Stata manual, reri (printed output)",
+     "url": "https://www.stata.com/manuals/rreri.pdf",
+     "kind": "published",
+     "measure": "reri",
+     "method": "delta",
+     "part": "lower",
+     "value": -0.466172,
+     "tol": 2e-05
+    },
+    {
+     "tool": "Stata manual, reri (printed output)",
+     "url": "https://www.stata.com/manuals/rreri.pdf",
+     "kind": "published",
+     "measure": "reri",
+     "method": "delta",
+     "part": "upper",
+     "value": 1.310677,
+     "tol": 2.6213540000000005e-05
+    },
+    {
+     "tool": "Stata manual, reri (printed output)",
+     "url": "https://www.stata.com/manuals/rreri.pdf",
+     "kind": "published",
+     "measure": "ap",
+     "method": "delta",
+     "part": "est",
+     "value": 0.2376286,
+     "tol": 2e-05
+    },
+    {
+     "tool": "Stata manual, reri (printed output)",
+     "url": "https://www.stata.com/manuals/rreri.pdf",
+     "kind": "published",
+     "measure": "ap",
+     "method": "delta",
+     "part": "lower",
+     "value": -0.1910276,
+     "tol": 2e-05
+    },
+    {
+     "tool": "Stata manual, reri (printed output)",
+     "url": "https://www.stata.com/manuals/rreri.pdf",
+     "kind": "published",
+     "measure": "ap",
+     "method": "delta",
+     "part": "upper",
+     "value": 0.6662848,
+     "tol": 2e-05
+    },
+    {
+     "tool": "Stata manual, reri (printed output)",
+     "url": "https://www.stata.com/manuals/rreri.pdf",
+     "kind": "published",
+     "measure": "s",
+     "method": "delta",
+     "part": "est",
+     "value": 2.190483,
+     "tol": 4.3809660000000006e-05
+    },
+    {
+     "tool": "Stata manual, reri (printed output)",
+     "url": "https://www.stata.com/manuals/rreri.pdf",
+     "kind": "published",
+     "measure": "s",
+     "method": "delta",
+     "part": "lower",
+     "value": 0.3548285,
+     "tol": 2e-05
+    },
+    {
+     "tool": "Stata manual, reri (printed output)",
+     "url": "https://www.stata.com/manuals/rreri.pdf",
+     "kind": "published",
+     "measure": "s",
+     "method": "delta",
+     "part": "upper",
+     "value": 13.52263,
+     "tol": 0.0002704526
+    },
+    {
+     "tool": "epiR 3.0.1 epi.interaction",
+     "url": "https://cran.r-project.org/package=epiR",
+     "kind": "run",
+     "measure": "reri",
+     "method": "delta",
+     "part": "est",
+     "value": 0.42225230195053,
+     "tol": 1e-06
+    },
+    {
+     "tool": "epiR 3.0.1 epi.interaction",
+     "url": "https://cran.r-project.org/package=epiR",
+     "kind": "run",
+     "measure": "reri",
+     "method": "delta",
+     "part": "lower",
+     "value": -0.466184013080466,
+     "tol": 1e-06
+    },
+    {
+     "tool": "epiR 3.0.1 epi.interaction",
+     "url": "https://cran.r-project.org/package=epiR",
+     "kind": "run",
+     "measure": "reri",
+     "method": "delta",
+     "part": "upper",
+     "value": 1.31068861698153,
+     "tol": 1.31068861698153e-06
+    },
+    {
+     "tool": "epiR 3.0.1 epi.interaction",
+     "url": "https://cran.r-project.org/package=epiR",
+     "kind": "run",
+     "measure": "ap",
+     "method": "delta",
+     "part": "est",
+     "value": 0.237628587416448,
+     "tol": 1e-06
+    },
+    {
+     "tool": "epiR 3.0.1 epi.interaction",
+     "url": "https://cran.r-project.org/package=epiR",
+     "kind": "run",
+     "measure": "ap",
+     "method": "delta",
+     "part": "lower",
+     "value": -0.191032232683418,
+     "tol": 1e-06
+    },
+    {
+     "tool": "epiR 3.0.1 epi.interaction",
+     "url": "https://cran.r-project.org/package=epiR",
+     "kind": "run",
+     "measure": "ap",
+     "method": "delta",
+     "part": "upper",
+     "value": 0.666289407516313,
+     "tol": 1e-06
+    },
+    {
+     "tool": "epiR 3.0.1 epi.interaction",
+     "url": "https://cran.r-project.org/package=epiR",
+     "kind": "run",
+     "measure": "s",
+     "method": "delta",
+     "part": "est",
+     "value": 2.19048249946957,
+     "tol": 2.19048249946957e-06
+    },
+    {
+     "tool": "epiR 3.0.1 epi.interaction",
+     "url": "https://cran.r-project.org/package=epiR",
+     "kind": "run",
+     "measure": "s",
+     "method": "delta",
+     "part": "lower",
+     "value": 0.35482505153878,
+     "tol": 1e-06
+    },
+    {
+     "tool": "epiR 3.0.1 epi.interaction",
+     "url": "https://cran.r-project.org/package=epiR",
+     "kind": "run",
+     "measure": "s",
+     "method": "delta",
+     "part": "upper",
+     "value": 13.5227587783723,
+     "tol": 1.35227587783723e-05
+    },
+    {
+     "tool": "interactionR 0.1.7 MOVER",
+     "url": "https://cran.r-project.org/package=interactionR",
+     "kind": "run",
+     "measure": "reri",
+     "method": "mover",
+     "part": "est",
+     "value": 0.42225230195053,
+     "tol": 1e-06
+    },
+    {
+     "tool": "interactionR 0.1.7 MOVER",
+     "url": "https://cran.r-project.org/package=interactionR",
+     "kind": "run",
+     "measure": "reri",
+     "method": "mover",
+     "part": "lower",
+     "value": -0.440726654958147,
+     "tol": 1e-06
+    },
+    {
+     "tool": "interactionR 0.1.7 MOVER",
+     "url": "https://cran.r-project.org/package=interactionR",
+     "kind": "run",
+     "measure": "reri",
+     "method": "mover",
+     "part": "upper",
+     "value": 1.44057290583026,
+     "tol": 1.44057290583026e-06
+    },
+    {
+     "tool": "interactionR 0.1.7 MOVER",
+     "url": "https://cran.r-project.org/package=interactionR",
+     "kind": "run",
+     "measure": "ap",
+     "method": "mover",
+     "part": "est",
+     "value": 0.237628587416448,
+     "tol": 1e-06
+    },
+    {
+     "tool": "interactionR 0.1.7 MOVER",
+     "url": "https://cran.r-project.org/package=interactionR",
+     "kind": "run",
+     "measure": "ap",
+     "method": "mover",
+     "part": "lower",
+     "value": -0.404375681628427,
+     "tol": 1e-06
+    },
+    {
+     "tool": "interactionR 0.1.7 MOVER",
+     "url": "https://cran.r-project.org/package=interactionR",
+     "kind": "run",
+     "measure": "ap",
+     "method": "mover",
+     "part": "upper",
+     "value": 0.518069417881281,
+     "tol": 1e-06
+    },
+    {
+     "tool": "interactionR 0.1.7 MOVER",
+     "url": "https://cran.r-project.org/package=interactionR",
+     "kind": "run",
+     "measure": "s",
+     "method": "mover",
+     "part": "est",
+     "value": 2.19048249946957,
+     "tol": 2.19048249946957e-06
+    },
+    {
+     "tool": "interactionR 0.1.7 MOVER",
+     "url": "https://cran.r-project.org/package=interactionR",
+     "kind": "run",
+     "measure": "s",
+     "method": "mover",
+     "part": "lower",
+     "value": 0.35482505153878,
+     "tol": 1e-06
+    },
+    {
+     "tool": "interactionR 0.1.7 MOVER",
+     "url": "https://cran.r-project.org/package=interactionR",
+     "kind": "run",
+     "measure": "s",
+     "method": "mover",
+     "part": "upper",
+     "value": 13.5227587783723,
+     "tol": 1.35227587783723e-05
+    },
+    {
+     "tool": "Zou's SAS code (port)",
+     "url": "https://doi.org/10.1093/aje/kwn104",
+     "kind": "run",
+     "measure": "reri",
+     "method": "mover",
+     "part": "est",
+     "value": 0.42225230195052843,
+     "tol": 1e-09
+    },
+    {
+     "tool": "Zou's SAS code (port)",
+     "url": "https://doi.org/10.1093/aje/kwn104",
+     "kind": "run",
+     "measure": "reri",
+     "method": "mover",
+     "part": "lower",
+     "value": -0.4407266549581489,
+     "tol": 1e-09
+    },
+    {
+     "tool": "Zou's SAS code (port)",
+     "url": "https://doi.org/10.1093/aje/kwn104",
+     "kind": "run",
+     "measure": "reri",
+     "method": "mover",
+     "part": "upper",
+     "value": 1.4405729058302543,
+     "tol": 1.4405729058302543e-09
+    },
+    {
+     "tool": "Zou's SAS code (port)",
+     "url": "https://doi.org/10.1093/aje/kwn104",
+     "kind": "run",
+     "measure": "ap",
+     "method": "mover",
+     "part": "est",
+     "value": 0.237628587416447,
+     "tol": 1e-09
+    },
+    {
+     "tool": "Zou's SAS code (port)",
+     "url": "https://doi.org/10.1093/aje/kwn104",
+     "kind": "run",
+     "measure": "ap",
+     "method": "mover",
+     "part": "lower",
+     "value": -0.4043756816284285,
+     "tol": 1e-09
+    },
+    {
+     "tool": "Zou's SAS code (port)",
+     "url": "https://doi.org/10.1093/aje/kwn104",
+     "kind": "run",
+     "measure": "ap",
+     "method": "mover",
+     "part": "upper",
+     "value": 0.5180694178812806,
+     "tol": 1e-09
+    },
+    {
+     "tool": "Zou's SAS code (port)",
+     "url": "https://doi.org/10.1093/aje/kwn104",
+     "kind": "run",
+     "measure": "s",
+     "method": "delta",
+     "part": "est",
+     "value": 2.1904824994695633,
+     "tol": 2.1904824994695634e-09
+    },
+    {
+     "tool": "Zou's SAS code (port)",
+     "url": "https://doi.org/10.1093/aje/kwn104",
+     "kind": "run",
+     "measure": "s",
+     "method": "delta",
+     "part": "lower",
+     "value": 0.3548250515387794,
+     "tol": 1e-09
+    },
+    {
+     "tool": "Zou's SAS code (port)",
+     "url": "https://doi.org/10.1093/aje/kwn104",
+     "kind": "run",
+     "measure": "s",
+     "method": "delta",
+     "part": "upper",
+     "value": 13.522758778372282,
+     "tol": 1.3522758778372283e-08
+    }
+   ]
+  },
+  {
+   "id": "rates_made_up",
+   "label": "Person-time table made up for this check (cases and person-years), rates",
+   "design": "rate",
+   "groups": [
+    [
+     15,
+     10000
+    ],
+    [
+     24,
+     9000
+    ],
+    [
+     21,
+     8500
+    ],
+    [
+     52,
+     7200
+    ]
+   ],
+   "recode": false,
+   "refs": [
+    {
+     "tool": "epiR 3.0.1 epi.interaction",
+     "url": "https://cran.r-project.org/package=epiR",
+     "kind": "run",
+     "measure": "reri",
+     "method": "delta",
+     "part": "est",
+     "value": 2.38997821350763,
+     "tol": 2.38997821350763e-06
+    },
+    {
+     "tool": "epiR 3.0.1 epi.interaction",
+     "url": "https://cran.r-project.org/package=epiR",
+     "kind": "run",
+     "measure": "reri",
+     "method": "delta",
+     "part": "lower",
+     "value": 0.598473412205147,
+     "tol": 1e-06
+    },
+    {
+     "tool": "epiR 3.0.1 epi.interaction",
+     "url": "https://cran.r-project.org/package=epiR",
+     "kind": "run",
+     "measure": "reri",
+     "method": "delta",
+     "part": "upper",
+     "value": 4.18148301481011,
+     "tol": 4.181483014810109e-06
+    },
+    {
+     "tool": "epiR 3.0.1 epi.interaction",
+     "url": "https://cran.r-project.org/package=epiR",
+     "kind": "run",
+     "measure": "ap",
+     "method": "delta",
+     "part": "est",
+     "value": 0.496380090497738,
+     "tol": 1e-06
+    },
+    {
+     "tool": "epiR 3.0.1 epi.interaction",
+     "url": "https://cran.r-project.org/package=epiR",
+     "kind": "run",
+     "measure": "ap",
+     "method": "delta",
+     "part": "lower",
+     "value": 0.226174061384732,
+     "tol": 1e-06
+    },
+    {
+     "tool": "epiR 3.0.1 epi.interaction",
+     "url": "https://cran.r-project.org/package=epiR",
+     "kind": "run",
+     "measure": "ap",
+     "method": "delta",
+     "part": "upper",
+     "value": 0.766586119610744,
+     "tol": 1e-06
+    },
+    {
+     "tool": "epiR 3.0.1 epi.interaction",
+     "url": "https://cran.r-project.org/package=epiR",
+     "kind": "run",
+     "measure": "s",
+     "method": "delta",
+     "part": "est",
+     "value": 2.67737003058104,
+     "tol": 2.67737003058104e-06
+    },
+    {
+     "tool": "epiR 3.0.1 epi.interaction",
+     "url": "https://cran.r-project.org/package=epiR",
+     "kind": "run",
+     "measure": "s",
+     "method": "delta",
+     "part": "lower",
+     "value": 1.01279747141867,
+     "tol": 1.01279747141867e-06
+    },
+    {
+     "tool": "epiR 3.0.1 epi.interaction",
+     "url": "https://cran.r-project.org/package=epiR",
+     "kind": "run",
+     "measure": "s",
+     "method": "delta",
+     "part": "upper",
+     "value": 7.07773319241466,
+     "tol": 7.077733192414659e-06
+    },
+    {
+     "tool": "interactionR 0.1.7 MOVER",
+     "url": "https://cran.r-project.org/package=interactionR",
+     "kind": "run",
+     "measure": "reri",
+     "method": "mover",
+     "part": "est",
+     "value": 2.38997821350763,
+     "tol": 2.38997821350763e-06
+    },
+    {
+     "tool": "interactionR 0.1.7 MOVER",
+     "url": "https://cran.r-project.org/package=interactionR",
+     "kind": "run",
+     "measure": "reri",
+     "method": "mover",
+     "part": "lower",
+     "value": 0.562792359620321,
+     "tol": 1e-06
+    },
+    {
+     "tool": "interactionR 0.1.7 MOVER",
+     "url": "https://cran.r-project.org/package=interactionR",
+     "kind": "run",
+     "measure": "reri",
+     "method": "mover",
+     "part": "upper",
+     "value": 5.17302619435744,
+     "tol": 5.17302619435744e-06
+    },
+    {
+     "tool": "interactionR 0.1.7 MOVER",
+     "url": "https://cran.r-project.org/package=interactionR",
+     "kind": "run",
+     "measure": "ap",
+     "method": "mover",
+     "part": "est",
+     "value": 0.496380090497738,
+     "tol": 1e-06
+    },
+    {
+     "tool": "interactionR 0.1.7 MOVER",
+     "url": "https://cran.r-project.org/package=interactionR",
+     "kind": "run",
+     "measure": "ap",
+     "method": "mover",
+     "part": "lower",
+     "value": 0.147509736797437,
+     "tol": 1e-06
+    },
+    {
+     "tool": "interactionR 0.1.7 MOVER",
+     "url": "https://cran.r-project.org/package=interactionR",
+     "kind": "run",
+     "measure": "ap",
+     "method": "mover",
+     "part": "upper",
+     "value": 0.726316268546312,
+     "tol": 1e-06
+    },
+    {
+     "tool": "interactionR 0.1.7 MOVER",
+     "url": "https://cran.r-project.org/package=interactionR",
+     "kind": "run",
+     "measure": "s",
+     "method": "mover",
+     "part": "est",
+     "value": 2.67737003058104,
+     "tol": 2.67737003058104e-06
+    },
+    {
+     "tool": "interactionR 0.1.7 MOVER",
+     "url": "https://cran.r-project.org/package=interactionR",
+     "kind": "run",
+     "measure": "s",
+     "method": "mover",
+     "part": "lower",
+     "value": 1.01279747141867,
+     "tol": 1.01279747141867e-06
+    },
+    {
+     "tool": "interactionR 0.1.7 MOVER",
+     "url": "https://cran.r-project.org/package=interactionR",
+     "kind": "run",
+     "measure": "s",
+     "method": "mover",
+     "part": "upper",
+     "value": 7.07773319241466,
+     "tol": 7.077733192414659e-06
+    },
+    {
+     "tool": "Zou's SAS code (port)",
+     "url": "https://doi.org/10.1093/aje/kwn104",
+     "kind": "run",
+     "measure": "reri",
+     "method": "mover",
+     "part": "est",
+     "value": 2.389978213507625,
+     "tol": 2.389978213507625e-09
+    },
+    {
+     "tool": "Zou's SAS code (port)",
+     "url": "https://doi.org/10.1093/aje/kwn104",
+     "kind": "run",
+     "measure": "reri",
+     "method": "mover",
+     "part": "lower",
+     "value": 0.5627923596203201,
+     "tol": 1e-09
+    },
+    {
+     "tool": "Zou's SAS code (port)",
+     "url": "https://doi.org/10.1093/aje/kwn104",
+     "kind": "run",
+     "measure": "reri",
+     "method": "mover",
+     "part": "upper",
+     "value": 5.173026194357432,
+     "tol": 5.173026194357432e-09
+    },
+    {
+     "tool": "Zou's SAS code (port)",
+     "url": "https://doi.org/10.1093/aje/kwn104",
+     "kind": "run",
+     "measure": "ap",
+     "method": "mover",
+     "part": "est",
+     "value": 0.4963800904977378,
+     "tol": 1e-09
+    },
+    {
+     "tool": "Zou's SAS code (port)",
+     "url": "https://doi.org/10.1093/aje/kwn104",
+     "kind": "run",
+     "measure": "ap",
+     "method": "mover",
+     "part": "lower",
+     "value": 0.14750973679743645,
+     "tol": 1e-09
+    },
+    {
+     "tool": "Zou's SAS code (port)",
+     "url": "https://doi.org/10.1093/aje/kwn104",
+     "kind": "run",
+     "measure": "ap",
+     "method": "mover",
+     "part": "upper",
+     "value": 0.7263162685463118,
+     "tol": 1e-09
+    },
+    {
+     "tool": "Zou's SAS code (port)",
+     "url": "https://doi.org/10.1093/aje/kwn104",
+     "kind": "run",
+     "measure": "s",
+     "method": "delta",
+     "part": "est",
+     "value": 2.6773700305810415,
+     "tol": 2.6773700305810416e-09
+    },
+    {
+     "tool": "Zou's SAS code (port)",
+     "url": "https://doi.org/10.1093/aje/kwn104",
+     "kind": "run",
+     "measure": "s",
+     "method": "delta",
+     "part": "lower",
+     "value": 1.0127974714186674,
+     "tol": 1.0127974714186674e-09
+    },
+    {
+     "tool": "Zou's SAS code (port)",
+     "url": "https://doi.org/10.1093/aje/kwn104",
+     "kind": "run",
+     "measure": "s",
+     "method": "delta",
+     "part": "upper",
+     "value": 7.077733192414646,
+     "tol": 7.077733192414647e-09
+    }
+   ]
+  },
+  {
+   "id": "preventive_made_up",
+   "label": "Case-control table made up for this check, A preventive; as entered",
+   "design": "odds",
+   "groups": [
+    [
+     40,
+     160
+    ],
+    [
+     22,
+     178
+    ],
+    [
+     45,
+     155
+    ],
+    [
+     30,
+     170
+    ]
+   ],
+   "recode": false,
+   "refs": [
+    {
+     "tool": "epiR 3.0.1 epi.interaction",
+     "url": "https://cran.r-project.org/package=epiR",
+     "kind": "run",
+     "measure": "reri",
+     "method": "delta",
+     "part": "est",
+     "value": 0.0502100078886181,
+     "tol": 1e-06
+    },
+    {
+     "tool": "epiR 3.0.1 epi.interaction",
+     "url": "https://cran.r-project.org/package=epiR",
+     "kind": "run",
+     "measure": "reri",
+     "method": "delta",
+     "part": "lower",
+     "value": -0.566113337905008,
+     "tol": 1e-06
+    },
+    {
+     "tool": "epiR 3.0.1 epi.interaction",
+     "url": "https://cran.r-project.org/package=epiR",
+     "kind": "run",
+     "measure": "reri",
+     "method": "delta",
+     "part": "upper",
+     "value": 0.666533353682244,
+     "tol": 1e-06
+    },
+    {
+     "tool": "epiR 3.0.1 epi.interaction",
+     "url": "https://cran.r-project.org/package=epiR",
+     "kind": "run",
+     "measure": "ap",
+     "method": "delta",
+     "part": "est",
+     "value": 0.0711308445088759,
+     "tol": 1e-06
+    },
+    {
+     "tool": "epiR 3.0.1 epi.interaction",
+     "url": "https://cran.r-project.org/package=epiR",
+     "kind": "run",
+     "measure": "ap",
+     "method": "delta",
+     "part": "lower",
+     "value": -0.803662979126552,
+     "tol": 1e-06
+    },
+    {
+     "tool": "epiR 3.0.1 epi.interaction",
+     "url": "https://cran.r-project.org/package=epiR",
+     "kind": "run",
+     "measure": "ap",
+     "method": "delta",
+     "part": "upper",
+     "value": 0.945924668144304,
+     "tol": 1e-06
+    },
+    {
+     "tool": "epiR 3.0.1 epi.interaction",
+     "url": "https://cran.r-project.org/package=epiR",
+     "kind": "run",
+     "measure": "s",
+     "method": "delta",
+     "part": "est",
+     "value": 0.854179566563476,
+     "tol": 1e-06
+    },
+    {
+     "tool": "epiR 3.0.1 epi.interaction",
+     "url": "https://cran.r-project.org/package=epiR",
+     "kind": "run",
+     "measure": "s",
+     "method": "delta",
+     "part": "lower",
+     "value": 0.141927339816949,
+     "tol": 1e-06
+    },
+    {
+     "tool": "epiR 3.0.1 epi.interaction",
+     "url": "https://cran.r-project.org/package=epiR",
+     "kind": "run",
+     "measure": "s",
+     "method": "delta",
+     "part": "upper",
+     "value": 5.14081876596574,
+     "tol": 5.14081876596574e-06
+    },
+    {
+     "tool": "interactionR 0.1.7 MOVER",
+     "url": "https://cran.r-project.org/package=interactionR",
+     "kind": "run",
+     "measure": "reri",
+     "method": "mover",
+     "part": "est",
+     "value": 0.0502100078886181,
+     "tol": 1e-06
+    },
+    {
+     "tool": "interactionR 0.1.7 MOVER",
+     "url": "https://cran.r-project.org/package=interactionR",
+     "kind": "run",
+     "measure": "reri",
+     "method": "mover",
+     "part": "lower",
+     "value": -0.777646165241296,
+     "tol": 1e-06
+    },
+    {
+     "tool": "interactionR 0.1.7 MOVER",
+     "url": "https://cran.r-project.org/package=interactionR",
+     "kind": "run",
+     "measure": "reri",
+     "method": "mover",
+     "part": "upper",
+     "value": 0.567682718477202,
+     "tol": 1e-06
+    },
+    {
+     "tool": "interactionR 0.1.7 MOVER",
+     "url": "https://cran.r-project.org/package=interactionR",
+     "kind": "run",
+     "measure": "ap",
+     "method": "mover",
+     "part": "est",
+     "value": 0.071130844508876,
+     "tol": 1e-06
+    },
+    {
+     "tool": "interactionR 0.1.7 MOVER",
+     "url": "https://cran.r-project.org/package=interactionR",
+     "kind": "run",
+     "measure": "ap",
+     "method": "mover",
+     "part": "lower",
+     "value": -1.12592302162308,
+     "tol": 1.12592302162308e-06
+    },
+    {
+     "tool": "interactionR 0.1.7 MOVER",
+     "url": "https://cran.r-project.org/package=interactionR",
+     "kind": "run",
+     "measure": "ap",
+     "method": "mover",
+     "part": "upper",
+     "value": 0.878980628121121,
+     "tol": 1e-06
+    }
+   ]
+  },
+  {
+   "id": "preventive_made_up_recoded",
+   "label": "The same table recoded so the lowest-odds group is the reference (Knol et al. 2011)",
+   "design": "odds",
+   "groups": [
+    [
+     40,
+     160
+    ],
+    [
+     22,
+     178
+    ],
+    [
+     45,
+     155
+    ],
+    [
+     30,
+     170
+    ]
+   ],
+   "recode": true,
+   "refs": [
+    {
+     "tool": "interactionR 0.1.7 MOVER",
+     "url": "https://cran.r-project.org/package=interactionR",
+     "kind": "run",
+     "measure": "reri",
+     "method": "mover",
+     "part": "est",
+     "value": -0.101561152320189,
+     "tol": 1e-06
+    },
+    {
+     "tool": "interactionR 0.1.7 MOVER",
+     "url": "https://cran.r-project.org/package=interactionR",
+     "kind": "run",
+     "measure": "reri",
+     "method": "mover",
+     "part": "lower",
+     "value": -1.94889450948765,
+     "tol": 1.94889450948765e-06
+    },
+    {
+     "tool": "interactionR 0.1.7 MOVER",
+     "url": "https://cran.r-project.org/package=interactionR",
+     "kind": "run",
+     "measure": "reri",
+     "method": "mover",
+     "part": "upper",
+     "value": 1.16272291676886,
+     "tol": 1.1627229167688599e-06
+    },
+    {
+     "tool": "interactionR 0.1.7 MOVER",
+     "url": "https://cran.r-project.org/package=interactionR",
+     "kind": "run",
+     "measure": "ap",
+     "method": "mover",
+     "part": "est",
+     "value": -0.0432363956818782,
+     "tol": 1e-06
+    },
+    {
+     "tool": "interactionR 0.1.7 MOVER",
+     "url": "https://cran.r-project.org/package=interactionR",
+     "kind": "run",
+     "measure": "ap",
+     "method": "mover",
+     "part": "lower",
+     "value": -0.774226312264061,
+     "tol": 1e-06
+    },
+    {
+     "tool": "interactionR 0.1.7 MOVER",
+     "url": "https://cran.r-project.org/package=interactionR",
+     "kind": "run",
+     "measure": "ap",
+     "method": "mover",
+     "part": "upper",
+     "value": 0.395221464618839,
+     "tol": 1e-06
+    },
+    {
+     "tool": "interactionR 0.1.7 MOVER",
+     "url": "https://cran.r-project.org/package=interactionR",
+     "kind": "run",
+     "measure": "s",
+     "method": "mover",
+     "part": "est",
+     "value": 0.929983647985714,
+     "tol": 1e-06
+    },
+    {
+     "tool": "interactionR 0.1.7 MOVER",
+     "url": "https://cran.r-project.org/package=interactionR",
+     "kind": "run",
+     "measure": "s",
+     "method": "mover",
+     "part": "lower",
+     "value": 0.381684898720518,
+     "tol": 1e-06
+    },
+    {
+     "tool": "interactionR 0.1.7 MOVER",
+     "url": "https://cran.r-project.org/package=interactionR",
+     "kind": "run",
+     "measure": "s",
+     "method": "mover",
+     "part": "upper",
+     "value": 2.26592560622657,
+     "tol": 2.26592560622657e-06
+    }
+   ]
+  }
+ ]
+}
