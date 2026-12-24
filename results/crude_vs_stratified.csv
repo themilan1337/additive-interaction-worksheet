@@ -1,0 +1,5 @@
+scenario,risk_c0,risk_c1,risk_ratios_00_10_01_11,p_c1_by_group_00_10_01_11,true_reri,true_ap,crude_reri,crude_ap,worksheet_crude_reri,worksheet_crude_ap,worksheet_stratum0_reri,worksheet_stratum1_reri
+No confounding,0.010000,0.040000,1/2/2/5,0.4/0.4/0.4/0.4,2.000000,0.400000,2.000000,0.400000,2.000000,0.400000,2.000000,2.000000
+"Confounder raises risk, more common when exposed",0.010000,0.040000,1/2/2/5,0.2/0.4/0.4/0.6,2.000000,0.400000,4.250000,0.485714,4.250000,0.485714,2.000000,2.000000
+"Confounder lowers risk, more common when exposed",0.040000,0.010000,1/2/2/5,0.2/0.4/0.4/0.6,2.000000,0.400000,0.941176,0.290909,0.941176,0.290909,2.000000,2.000000
+"Exact additivity, confounder raises risk",0.010000,0.040000,1/2/2/3,0.2/0.4/0.4/0.6,0.000000,0.000000,0.750000,0.142857,0.750000,0.142857,0.000000,0.000000

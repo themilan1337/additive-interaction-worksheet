@@ -64,6 +64,15 @@ estimates of Knol and colleagues before and after recoding.
 
 `src/addint/` is a separate Python implementation of the delta method. References are listed in `SOURCES.md`.
 
+## Simulations
+
+`scripts/coverage_delta_mover.py` measures how often the delta-method and MOVER 95% intervals for RERI and AP contain
+the true value in small cohort and case-control tables, and `scripts/small_cells.py` does this for the delta method
+alone, including S, on cohort tables (10,000 simulated tables per setting, fixed seeds).
+`scripts/crude_vs_stratified.py` computes, without sampling, how far a confounder moves the crude RERI and AP from
+their values within its strata. Run each with `uv run python scripts/<name>.py`; each writes the CSV of the same name
+in `results/`.
+
 ## Limitations
 
 - The ratios are crude. To adjust for confounders, fit a model and use software that takes its coefficients.
